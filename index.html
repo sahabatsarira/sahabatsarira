@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SARIRA — Sahabat Remaja Sehat Jiwa dan Raga">
+<title>SARIRA — Sahabat Remaja Sehat Jiwa dan Raga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#beranda" aria-label="SARIRA"><img src="sarira-logo.png" alt="SARIRA — Sahabat Remaja Sehat Jiwa dan Raga"></a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a class="active" href="#beranda">Beranda</a><a href="#mood">Kenali Kondisiku</a><a href="#cerita">Ruang Cerita</a><a href="#komunitas">Cerita Kita</a><a href="#bantuan">Butuh Bantuan?</a><a href="#tentang">Tentang SARIRA</a>
+    </nav>
+    <button class="host-btn user-login-btn" type="button" onclick="openUserLogin()">♙ <span id="userLoginLabel">Login Pengguna</span></button>
+  </div>
+</header>
+
+<main>
+<section id="beranda" class="hero">
+  <div class="hero-bg"></div><div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1>Kamu Cerita,<br><em>SARIRA</em> Mendengarkan</h1>
+      <p>Tempat aman untukmu bercerita.<br>Tentang apa pun yang kamu rasakan,<br>kapan pun kamu butuh didengar.</p>
+      <a class="cta" href="#cerita">⌁ &nbsp; Kirim Cerita Sekarang</a>
+      <div class="trust">♢ &nbsp; Aman &nbsp;•&nbsp; Rahasia &nbsp;•&nbsp; Tanpa Judgement</div>
+    </div>
+  </div>
+  <div class="hero-wave"></div>
+</section>
+
+<section class="intro-title"><h2>SARIRA ADA UNTUKMU</h2><div class="leaf-line"><span></span> ❧ <span></span></div></section>
+<section class="feature-grid">
+  <article class="feature"><div class="feature-icon shield">✓</div><div><h3>Aman &amp; Rahasia</h3><p>Cerita kamu aman bersama kami.<br>Identitas kamu selalu dirahasiakan.</p></div></article>
+  <article class="feature"><div class="feature-icon heart">♥</div><div><h3>Didengar dengan Empati</h3><p>SARIRA mendengarkan tanpa menghakimi,<br>dengan hati yang tulus.</p></div></article>
+  <article class="feature"><div class="feature-icon sprout">♣</div><div><h3>Tumbuh Bersama</h3><p>Setiap cerita adalah langkah kecil<br>menuju dirimu yang lebih kuat.</p></div></article>
+</section>
+
+<section id="mood" class="mood-section section"><div class="section-heading"><h2>Bagaimana perasaanmu hari ini?</h2><p>Pilih yang paling menggambarkan keadaanmu saat ini.</p></div><div id="moodGrid" class="mood-grid"></div><div id="moodResponse" class="mood-response hidden"></div></section>
+
+<section class="action-grid section">
+ <article class="action-card green" onclick="openScreening()"><div class="action-icon">🌱</div><div><h3>Kenali Kondisiku</h3><p>Lakukan skrining singkat untuk memahami kondisi yang kamu rasakan.</p><button>Mulai Skrining →</button></div></article>
+ <article id="cerita" class="action-card purple" onclick="openStory()"><div class="action-icon">💬</div><div><h3>Ruang Cerita SARIRA</h3><p>Ceritakan apa yang sedang kamu rasakan secara anonim.</p><button>Mulai Bercerita →</button></div></article>
+ <article id="komunitas" class="action-card yellow"><div class="action-icon">🌼</div><div><h3>Cerita Kita</h3><p>Baca cerita teman-teman anonim dan berikan dukungan positif.</p><a href="#stories">Lihat Cerita →</a></div></article>
+</section>
+
+<section id="bantuan" class="help section"><div class="section-heading"><h2>Butuh Bantuan?</h2><p>Pilih bantuan yang sesuai dengan kebutuhanmu.</p></div><div class="help-grid">
+ <article><span>👥</span><div><h3>Ingin ngobrol dengan seseorang</h3><p>Butuh teman bicara? Temukan pilihan dukungan yang tersedia.</p><button onclick="showInfo('Pilihan dukungan dan konselor dapat dihubungkan pada tahap berikutnya.')">Lihat pilihan konselor →</button></div></article>
+ <article><span>🧠</span><div><h3>Konsultasi kesehatan mental</h3><p>Informasi psikolog, psikiater, dan fasilitas kesehatan.</p><button onclick="showInfo('Daftar rujukan dapat dihubungkan ke layanan kesehatan setempat.')">Lihat pilihan layanan →</button></div></article>
+ <article class="urgent"><span>!</span><div><h3>Saya merasa tidak aman / butuh bantuan segera</h3><p>Jika kamu merasa terancam atau ingin menyakiti diri, cari bantuan sekarang.</p><button onclick="showInfo('SARIRA bukan layanan darurat. Jika kamu berada dalam bahaya, gunakan layanan darurat atau fasilitas kesehatan setempat.')">Dapatkan bantuan segera →</button></div></article>
+</div><p class="disclaimer">SARIRA bukan layanan darurat. Jika dalam keadaan berbahaya, segera hubungi layanan darurat setempat.</p></section>
+
+<section id="stories" class="stories section"><div class="section-heading left"><h2>Cerita Kita</h2><p>Ruang untuk saling memahami tanpa menghakimi.</p></div><div class="story-grid">
+ <article><small>Anonymous • 17 tahun</small><p>“Hari ini aku berhasil bangun dan pergi sekolah meskipun rasanya berat.”</p><div>❤️ Aku memahami &nbsp; 🌱 Semangat</div></article>
+ <article><small>Anonymous • 19 tahun</small><p>“Aku sedang belajar menerima bahwa tidak semua hal harus aku selesaikan sendiri.”</p><div>❤️ Aku memahami &nbsp; 🤍 Kamu tidak sendiri</div></article>
+ <article><small>Anonymous • 18 tahun</small><p>“Ternyata meminta bantuan bukan berarti aku lemah.”</p><div>❤️ Aku memahami &nbsp; 🌱 Semangat</div></article>
+</div></section>
+
+<section id="tentang" class="about section"><div><span>TENTANG SARIRA</span><h2>Ingat, kamu tidak sendiri.</h2><p>SARIRA hadir sebagai ruang yang hangat untuk mengenali perasaan, bercerita, dan menemukan dukungan.</p></div><a href="#beranda">Kembali ke atas ↑</a></section>
+</main>
+
+<nav class="mobile-bottom"><a href="#beranda">⌂<small>Beranda</small></a><a href="#mood">♡<small>Mood</small></a><a href="#cerita">▣<small>Cerita</small></a><a href="#bantuan">!<small>Bantuan</small></a><a href="#tentang">i<small>Tentang</small></a></nav>
+<footer><div class="footer-brand"><img src="sarira-logo.png" alt="SARIRA"></div><div class="footer-links"><a href="#beranda">Beranda</a><a href="#mood">Kenali Kondisiku</a><a href="#cerita">Ruang Cerita</a><a href="#komunitas">Cerita Kita</a><a href="#bantuan">Butuh Bantuan?</a><a href="#tentang">Tentang SARIRA</a></div><p>© 2026 SARIRA. Prototype awal.</p></footer>
+
+<div id="modal" class="modal hidden" onclick="closeModal(event)"><div class="modal-box" onclick="event.stopPropagation()"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
+<div id="userLoginModal" class="modal hidden" onclick="closeUserLogin(event)">
+  <div class="modal-box login-box" onclick="event.stopPropagation()">
+    <button class="close" onclick="closeUserLogin()">×</button>
+    <div class="login-icon">🌱</div>
+    <span class="login-kicker">RUANG PENGGUNA SARIRA</span>
+    <h2>Selamat datang kembali.</h2>
+    <p class="login-intro">Masuk untuk menyimpan perjalananmu di SARIRA dan melanjutkan cerita kapan saja.</p>
+    <form id="userLoginForm" onsubmit="loginUser(event)">
+      <label>Username atau email<input id="loginIdentity" type="text" autocomplete="username" placeholder="Masukkan username atau email" required></label>
+      <label>Password<input id="loginPassword" type="password" autocomplete="current-password" placeholder="Masukkan password" required></label>
+      <div class="login-row"><label class="remember"><input id="rememberLogin" type="checkbox"> Ingat saya</label><button type="button" class="forgot-btn" onclick="showInfo('Fitur lupa password akan kita hubungkan ke email SARIRA pada tahap berikutnya.')">Lupa password?</button></div>
+      <button class="login-submit" type="submit">Masuk ke SARIRA →</button>
+    </form>
+    <div id="loginMessage" class="login-message hidden"></div>
+    <p class="login-note">Login SARIRA menggunakan sesi aman dari server. Akun dan password tidak disimpan di browser.</p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body></html>
